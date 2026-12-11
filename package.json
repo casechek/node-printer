@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "jest": "^30.0.4",
-    "node-gyp": "^12.4.0"
+    "node-gyp": "^13.2.0"
   },
   "engines": {
     "node": ">= 20.0.0"
